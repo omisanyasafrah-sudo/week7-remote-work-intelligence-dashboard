@@ -1,0 +1,20 @@
+{
+  "name": "Week7 Vibrant",
+  "dataColors": ["#6D28D9", "#FF6B35", "#00BFA6", "#FFC400", "#2D7FF9", "#F72585", "#7ED957", "#1B1464"],
+  "background": "#FFFFFF",
+  "foreground": "#1B1464",
+  "tableAccent": "#6D28D9",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1B1464"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#1B1464"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#6D28D9"}
+  },
+  "visualStyles": {
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F3F0FF"}}, "transparency": 0}]}},
+    "*": {"*": {
+      "title": [{"show": true, "fontColor": {"solid": {"color": "#1B1464"}}, "fontSize": 12}],
+      "border": [{"show": true, "color": {"solid": {"color": "#DDD6FE"}}, "radius": 8}],
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}]
+    }}
+  }
+}

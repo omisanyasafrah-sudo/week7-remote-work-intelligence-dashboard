@@ -25,7 +25,7 @@ Every page can be filtered by survey year, gender, age group and Metro or Region
 ## Folder contents
 | Item | Purpose |
 |---|---|
-| `Week7_Remote_Work_Dashboard.pbix` | The Power BI report (shared by link, see below) |
+| `Week7_Remote_Work_Dashboard.pbix` | The Power BI report (https://drive.google.com/file/d/1YDhOqtVL5NwMtmMs8xOTIed1l5gHno4I/view?usp=sharing) |
 | `Week7_Remote_Work_Prep.ipynb` and `prepare_data.py` | Python data preparation: inspection, cleaning, reshaping into 10 tables |
 | `clean_data/` | The 10 prepared tables used by Power BI (coded demographic bands, no names or birth years) |
 | `docs/Week7_Executive_Summary.docx` | Findings and recommendations |
